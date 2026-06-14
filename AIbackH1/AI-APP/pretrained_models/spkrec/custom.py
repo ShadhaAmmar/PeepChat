@@ -1,0 +1,1 @@
+C:/Users/User/Downloads/AI-hadir/AI-APP/pretrained_models/spkrec/custom.py
